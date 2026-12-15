@@ -35,7 +35,7 @@
 window.PROJECTS = [
   {
     id: "gta-radio",
-    glyph: "images/icons/radio-32.png",
+    glyph: "images/icons/radio-32.png?v=caabda45",
     images: ["images/preview-gta-radio.png?v=b1887c61"],
     tech: ["Kotlin", "Jetpack Compose", "Media3", "Android Auto"],
     repo: "https://github.com/SuricataIngeniosa/gta-radio",
@@ -66,7 +66,7 @@ window.PROJECTS = [
   },
   {
     id: "magneto",
-    glyph: "images/icons/magneto_helmet-32.png",
+    glyph: "images/icons/magneto_helmet-32.png?v=b7845b38",
     images: ["images/preview-magneto.jpg?v=294538ef"],
     tech: ["Python", "Reinforcement Learning", "SAC + HER", "Stable-Baselines3", "Physics sim"],
     en: {
@@ -96,7 +96,7 @@ window.PROJECTS = [
   },
   {
     id: "eegflow",
-    glyph: "images/icons/brain-32.png",
+    glyph: "images/icons/brain-32.png?v=4a52adf9",
     images: ["images/preview-eegflow.png?v=4e2e2616"],
     tech: ["FastAPI", "PostgreSQL", "Streamlit", "Docker", "three.js"],
     repo: "https://github.com/VANAFA/eegflow-visor",
@@ -128,7 +128,7 @@ window.PROJECTS = [
   },
   {
     id: "noob",
-    glyph: "images/icons/wireframe_face-32.png",
+    glyph: "images/icons/wireframe_face-32.png?v=1b803242",
     images: ["images/noob-juego.jpg?v=130df100", "images/noob-poster.jpg?v=0e369d62"],
     tech: ["React", "TypeScript", "FastAPI", "Qwen3-4B", "LoRA"],
     repo: "https://github.com/VANAFA/llm-narrated-rpg",
@@ -159,7 +159,7 @@ window.PROJECTS = [
   },
   {
     id: "road-rage",
-    glyph: "images/icons/car_retro-32.png",
+    glyph: "images/icons/car_retro-32.png?v=40c7ad20",
     images: ["images/roadrage-carril.jpg?v=9665fd53", "images/roadrage-gradcam.jpg?v=6ad820f4", "images/roadrage-poster.jpg?v=fb3ff255"],
     tech: ["PyTorch", "YOLOP", "OpenCV", "PID", "Comma2k19"],
     repo: "https://github.com/VANAFA/beamng-lane-keeping-yolop",
