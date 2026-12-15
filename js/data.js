@@ -67,7 +67,7 @@ window.PROJECTS = [
   {
     id: "magneto",
     glyph: "images/icons/magnifying_glass-32.png?v=dafdea43",
-    images: ["images/preview-magneto.jpg"],
+    images: ["images/preview-magneto.jpg?v=294538ef"],
     tech: ["Python", "Reinforcement Learning", "SAC + HER", "Stable-Baselines3", "Physics sim"],
     en: {
       title: "M.A.G.N.E.T.O.",

@@ -2,9 +2,9 @@
 // Updated by hand right after every push - if the badge you see doesn't match
 // the commit you were told about, it's a caching problem, not a missed commit.
 window.SITE_VERSION = {
-  hash: "ab836bd",
-  updated: "2026-12-15 14:34 UTC",
-  url: "https://github.com/VANAFA/portfolio/commit/ab836bd"
+  hash: "0aed091",
+  updated: "2026-12-15 14:37 UTC",
+  url: "https://github.com/VANAFA/portfolio/commit/0aed091"
 };
 
 (function () {
