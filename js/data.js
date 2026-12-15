@@ -35,8 +35,8 @@
 window.PROJECTS = [
   {
     id: "gta-radio",
-    glyph: "images/icons/cd_audio_cd-32.png",
-    images: ["images/preview-gta-radio.png"],
+    glyph: "images/icons/cd_audio_cd-32.png?v=d958de28",
+    images: ["images/preview-gta-radio.png?v=b1887c61"],
     tech: ["Kotlin", "Jetpack Compose", "Media3", "Android Auto"],
     repo: "https://github.com/SuricataIngeniosa/gta-radio",
     en: {
@@ -66,8 +66,8 @@ window.PROJECTS = [
   },
   {
     id: "magneto",
-    glyph: "images/icons/magnifying_glass-32.png",
-    images: ["images/preview-magneto.png"],
+    glyph: "images/icons/magnifying_glass-32.png?v=dafdea43",
+    images: ["images/preview-magneto.png?v=bb335c46"],
     tech: ["Python", "Reinforcement Learning", "SAC + HER", "Stable-Baselines3", "Physics sim"],
     en: {
       title: "M.A.G.N.E.T.O.",
@@ -96,8 +96,8 @@ window.PROJECTS = [
   },
   {
     id: "eegflow",
-    glyph: "images/icons/chart1-32.png",
-    images: ["images/preview-eegflow.png"],
+    glyph: "images/icons/chart1-32.png?v=138ff1e0",
+    images: ["images/preview-eegflow.png?v=4e2e2616"],
     tech: ["FastAPI", "PostgreSQL", "Streamlit", "Docker", "three.js"],
     repo: "https://github.com/VANAFA/eegflow-visor",
     liveUrl: "https://vanafa.github.io/eegflow-visor/visor/resp0699.html",
@@ -129,7 +129,7 @@ window.PROJECTS = [
   {
     id: "noob",
     glyph: "images/icons/joystick-32.png?v=b8e0fc2d",
-    images: ["images/noob-juego.jpg", "images/noob-poster.jpg"],
+    images: ["images/noob-juego.jpg?v=130df100", "images/noob-poster.jpg?v=0e369d62"],
     tech: ["React", "TypeScript", "FastAPI", "Qwen3-4B", "LoRA"],
     repo: "https://github.com/VANAFA/llm-narrated-rpg",
     en: {
@@ -160,7 +160,7 @@ window.PROJECTS = [
   {
     id: "road-rage",
     glyph: "images/icons/camera3-32.png?v=6ed7094c",
-    images: ["images/roadrage-carril.jpg", "images/roadrage-gradcam.jpg", "images/roadrage-poster.jpg"],
+    images: ["images/roadrage-carril.jpg?v=9665fd53", "images/roadrage-gradcam.jpg?v=6ad820f4", "images/roadrage-poster.jpg?v=fb3ff255"],
     tech: ["PyTorch", "YOLOP", "OpenCV", "PID", "Comma2k19"],
     repo: "https://github.com/VANAFA/beamng-lane-keeping-yolop",
     en: {
@@ -223,7 +223,7 @@ window.PROJECTS = [
   {
     id: "scout-blueprints",
     glyph: "images/icons/paint_file-32.png?v=24d31d57",
-    images: ["images/scout-editor.jpg"],
+    images: ["images/scout-editor.jpg?v=bc2fec53"],
     tech: ["Python", "3-D geometry", "Scouting"],
     repo: "https://github.com/VANAFA/scout-camp-blueprint-generator",
     liveUrl: "https://vanafa.github.io/scout-camp-blueprint-generator/",
@@ -255,7 +255,7 @@ window.PROJECTS = [
   {
     id: "phoneme-synthesis",
     glyph: "images/icons/microphone-32.png?v=cc1ae2ae",
-    images: ["images/phoneme-sintetizados.png", "images/phoneme-psd.png"],
+    images: ["images/phoneme-sintetizados.png?v=85bde827", "images/phoneme-psd.png?v=408a52ed"],
     tech: ["Python", "SciPy", "DSP", "LPC"],
     repo: "https://github.com/VANAFA/phoneme-synthesis-estimation",
     en: {
@@ -286,7 +286,7 @@ window.PROJECTS = [
   {
     id: "this-site",
     glyph: "images/icons/computer_explorer-32.png?v=cc0d052a",
-    images: ["images/preview-this-site.png?v=03fd4171"],
+    images: ["images/preview-this-site.png?v=e44b9df1"],
     tech: ["HTML", "CSS", "JavaScript"],
     repo: "https://github.com/VANAFA/portfolio",
     liveUrl: "https://nallib.ar",
