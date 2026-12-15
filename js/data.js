@@ -69,6 +69,7 @@ window.PROJECTS = [
     glyph: "images/icons/magneto_helmet-32.png?v=b7845b38",
     images: ["images/preview-magneto.jpg?v=294538ef"],
     tech: ["Python", "Reinforcement Learning", "SAC + HER", "Stable-Baselines3", "Physics sim"],
+    repo: "https://github.com/VANAFA/magswarm-rl",
     en: {
       title: "M.A.G.N.E.T.O.",
       tagline: "Steering a swarm of magnetic microrobots with RL",
