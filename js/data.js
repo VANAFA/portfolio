@@ -195,7 +195,7 @@ window.PROJECTS = [
     images: ["images/preview-saints-calendar.png?v=df6bea6b"],
     tech: ["Python", "Scraping", "Static site"],
     repo: "https://github.com/VANAFA/catholic-saints-calendar",
-    liveUrl: "https://vanafa.github.io/catholic-saints-calendar/",
+    liveUrl: "https://santocalendario.nallib.ar/",
     en: {
       title: "Saints Calendar",
       tagline: "The daily saints and gospel, scraped and published",
