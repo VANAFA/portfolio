@@ -119,6 +119,11 @@ section and it gets minimize/maximize/close + a taskbar button for free.
 screenshots/photos into `images/` and point each project's `images` array at
 them in `js/data.js`.
 
+## Adding a recommended program
+
+Add a line to the `PROGRAMS` array at the end of `js/data.js` (name, 32px icon,
+website).
+
 ## Editing your name/bio/contact info
 
 Those are plain HTML in `index.html` (the "About Me" and "Contact" windows)

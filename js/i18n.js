@@ -58,6 +58,9 @@
       "bsod.text": "NALLIB.AR\n\nA fatal exception 0E has occurred at 0028:C0011E36 while dragging\nMY_COMPUTER.EXE onto RECYCLE_BIN.DLL.\n\n*  Press any key to terminate this desktop.\n*  Press any key again to restart nallib.ar. You will lose any\n   unsaved changes in all open windows.",
       "bsod.hint": "Press any key to continue _",
       "win.projects": "My Projects",
+      "win.programs": "Programs I Recommend",
+      "tb.programs": "Programs",
+      "programs.help": "Programs I use and recommend. Click one to visit its website.",
       "win.contact": "Contact",
       "win.blog": "Project Blog",
       "win.travel": "Travel Blog",
@@ -76,7 +79,7 @@
       "travel.readMore": "Read more →",
       "about.tagline": "AI Engineering student · Buenos Aires, Argentina",
       "about.p1":
-        "Fourth-year Artificial Intelligence Engineering student at Universidad de San Andrés, with hands-on project experience in computer vision, deep learning, and natural language models (pre-training and fine-tuning). I like roles that mix research with practical, applied AI development; and side projects that let me build the whole stack myself.",
+        "Fifth-year Artificial Intelligence Engineering student at Universidad de San Andrés, with hands-on project experience in computer vision, deep learning, and natural language models (pre-training and fine-tuning). I like roles that mix research with practical, applied AI development; and side projects that let me build the whole stack myself.",
       "about.p2":
         "Comfortable across Python, PyTorch, TensorFlow, OpenCV, C/C++, and Linux/Docker environments. Outside of engineering, I've spent years in Scouts leadership and community service work.",
       "about.email": "Email me",
@@ -182,6 +185,9 @@
       "bsod.text": "NALLIB.AR\n\nSe produjo una excepción fatal 0E en 0028:C0011E36 al arrastrar\nMI_PC.EXE hasta la PAPELERA.DLL.\n\n*  Presioná cualquier tecla para cerrar este escritorio.\n*  Volvé a presionar cualquier tecla para reiniciar nallib.ar. Vas a\n   perder los cambios sin guardar en todas las ventanas abiertas.",
       "bsod.hint": "Presioná cualquier tecla para continuar _",
       "win.projects": "Mis Proyectos",
+      "win.programs": "Programas que Recomiendo",
+      "tb.programs": "Programas",
+      "programs.help": "Programas que uso y recomiendo. Hacé clic en uno para ir a su página.",
       "win.contact": "Contacto",
       "win.blog": "Blog del Proyecto",
       "win.travel": "Blog de Viajes",
@@ -200,7 +206,7 @@
       "tb.contact": "Contacto",
       "about.tagline": "Estudiante de Ingeniería en IA · Buenos Aires, Argentina",
       "about.p1":
-        "Estudiante de cuarto año de Ingeniería en Inteligencia Artificial en la Universidad de San Andrés, con experiencia práctica en proyectos de visión por computadora, deep learning y modelos de lenguaje natural (pre-entrenamiento y fine-tuning). Me interesan los roles que mezclan investigación con desarrollo aplicado, y los proyectos propios donde puedo armar todo el stack yo mismo.",
+        "Estudiante de quinto año de Ingeniería en Inteligencia Artificial en la Universidad de San Andrés, con experiencia práctica en proyectos de visión por computadora, deep learning y modelos de lenguaje natural (pre-entrenamiento y fine-tuning). Me interesan los roles que mezclan investigación con desarrollo aplicado, y los proyectos propios donde puedo armar todo el stack yo mismo.",
       "about.p2":
         "Me manejo con Python, PyTorch, TensorFlow, OpenCV, C/C++ y entornos Linux/Docker. Fuera de la ingeniería, llevo años en el escultismo, en roles de liderazgo y servicio comunitario.",
       "about.email": "Escribime",

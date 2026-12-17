@@ -317,3 +317,11 @@ window.PROJECTS = [
     }
   }
 ];
+
+// "Programs I Recommend" window: one entry per program, names aren't translated.
+window.PROGRAMS = [
+  { name: "Zen Browser", glyph: "images/icons/zen-32.png", url: "https://zen-browser.app" },
+  { name: "Ubuntu Linux", glyph: "images/icons/ubuntu-32.png", url: "https://ubuntu.com" },
+  { name: "TIDAL", glyph: "images/icons/tidal-32.png", url: "https://tidal.com" },
+  { name: "YouTube ReVanced", glyph: "images/icons/revanced-32.png", url: "https://revanced.app" }
+];

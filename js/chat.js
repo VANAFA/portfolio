@@ -112,7 +112,7 @@ import {
       docs.reverse();
       messagesEl.innerHTML = docs.map(function (m) {
         var when = m.createdAt && m.createdAt.toDate ? m.createdAt.toDate() : null;
-        var timeStr = when ? when.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" }) : "";
+        var timeStr = when ? when.toLocaleString(undefined, { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
         var author = m.authorName || "?";
         return (
           '<p class="chat-line">' +

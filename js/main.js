@@ -38,6 +38,12 @@
     });
   }
 
+  document.getElementById("program-grid").innerHTML = (window.PROGRAMS || []).map(function (program) {
+    return '<a class="project-icon" href="' + escapeHtml(program.url) + '" target="_blank" rel="noopener">' +
+      '<span class="icon-glyph"><img src="' + escapeHtml(program.glyph) + '" alt=""></span>' +
+      '<span class="icon-label">' + escapeHtml(program.name) + "</span></a>";
+  }).join("");
+
   function fillModal(project) {
     var text = L(project);
     modalTitle.textContent = (text.title || project.id) + (text.tagline ? " - " + text.tagline : "");

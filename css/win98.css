@@ -814,6 +814,7 @@ hr.divider{
   font-family:inherit;
   font-size:12px;
   text-align:center;
+  text-decoration:none;
 }
 .project-grid.on-face .project-icon{ color:#000; }
 .project-icon .icon-glyph{
